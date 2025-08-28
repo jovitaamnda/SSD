@@ -1,0 +1,38 @@
+[
+  {
+    "name": ["Hiwin - Single Axis - KA Series", false],
+    "quantity": 100,
+    "date": "2025-07-15",
+    "progress": 85.0
+  },
+  {
+    "name": ["OnRobot - End Effector - RG2", false],
+    "quantity": 75,
+    "date": "2025-06-22",
+    "progress": 60.0
+  },
+  {
+    "name": ["Solomon Vision - Robot Accessories - AccuPick 3D", false],
+    "quantity": 120,
+    "date": "2025-05-10",
+    "progress": 92.0
+  },
+  {
+    "name": ["Hanshin Robochain - Cableveyor - HSS", false],
+    "quantity": 90,
+    "date": "2025-04-05",
+    "progress": 70.0
+  },
+  {
+    "name": ["Dobot Robot Edukasi Magician Lite", false],
+    "quantity": 60,
+    "date": "2025-03-20",
+    "progress": 45.0
+  },
+  {
+    "name": ["Epson Robot - 6 Axis Robot - VT6L All-in-One 6-Axis Robot", false],
+    "quantity": 110,
+    "date": "2025-02-10",
+    "progress": 80.0
+  }
+]
